@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Athens" },
+  { "id": 2, "name": "Berlin" },
+  { "id": 3, "name": "Budapest" },
+  { "id": 4, "name": "Calgary" },
+  { "id": 5, "name": "Florence" },
+  { "id": 6, "name": "London" },
+  { "id": 7, "name": "Madrid" },
+  { "id": 8, "name": "Milan" },
+  { "id": 9, "name": "Ottawa" },
+  { "id": 10, "name": "Rome" },
+  { "id": 11, "name": "Toronto" },
+  { "id": 12, "name": "Venice" }
+]
